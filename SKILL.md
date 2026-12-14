@@ -36,7 +36,12 @@ Use the supplied template as the page plan and visual reference. Each drafted sl
 
    Write copy that can be pasted into the slide. A figure placeholder names what it shows, its arrangement, labels, and whether an existing asset can supply it. If the reference page is text-only, say so and retain its layout.
 
-6. **Check before handoff.** Verify the total slide count, continuous final numbering, every slide's template mapping, distinct page roles, text-density targets, source-backed facts, and all figure placeholders. Keep contractual targets separate from achieved results. Leave unknown names, dates, finances, and results as explicit placeholders. Follow project-specific exclusions from the user. Create a PPT/PPTX only when requested.
+6. **Generate and place research visuals.** When a slide needs a research illustration, system architecture image, simulation scene, or conceptual scientific figure, use ImageGen to create the visual asset. Match the template's aspect ratio, palette, and visual density. Save the generated file inside the project deliverable and replace the manuscript placeholder with an embedded image or a relative asset link plus placement instructions. Inspect the generated image at slide size before handoff.
+   - For diagrams that need exact technical terms, metric names, formulas, numbers, axes, or arrows, ask ImageGen for a text-free visual base and put the verified labels and relationships in editable PowerPoint text/shapes. Check arrow direction and module relationships against the source material.
+   - Build data charts from verified source values and editable chart elements; never ask ImageGen to invent or render measured values. Use ImageGen for their illustrative artwork only when useful.
+   - Regenerate or edit an image if it contains misspelled text, invented values, or visual details that conflict with the source. Do not leave an unresolved image placeholder after the asset is created.
+
+7. **Check before handoff.** Verify the total slide count, continuous final numbering, every slide's template mapping, distinct page roles, text-density targets, source-backed facts, and all figure assets and placements. Keep contractual targets separate from achieved results. Leave unknown names, dates, finances, and results as explicit placeholders. Follow project-specific exclusions from the user. Create a PPT/PPTX only when requested.
 
 ## Quick Mapping Example
 
