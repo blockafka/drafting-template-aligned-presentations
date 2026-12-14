@@ -21,5 +21,5 @@ Restart or refresh Codex so it can discover the skill. Invoke it when preparing 
 
 ## Typical use
 
-The skill supports staged deliverables such as a template page map, slide-by-slide outline, paste-ready copy, and figure placement. For research illustrations, architecture figures, and simulation visuals, it uses ImageGen to create project assets and replace manuscript placeholders. Exact labels, equations, chart values, and arrow relationships remain source-checked and editable in the slide. For PDF templates it calls for splitting the source into one-page PDFs, rendering pages for visual inspection, and mapping PDF pages, printed template pages, screenshot IDs, and final slides separately.
+The skill supports staged deliverables such as a template page map, slide-by-slide outline, paste-ready copy, and figure placement. For framework and architecture figures, it uses ImageGen to create labeled box-and-arrow diagrams that follow the reference layout. It checks the labels and flow against project sources and uses editable slide text to repair any inaccurate generated text. Data charts use verified source values. For PDF templates it calls for splitting the source into one-page PDFs, rendering pages for visual inspection, and mapping PDF pages, printed template pages, screenshot IDs, and final slides separately.
 
