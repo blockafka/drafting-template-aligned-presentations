@@ -1,0 +1,62 @@
+---
+name: drafting-template-aligned-presentations
+description: Use when preparing or revising presentation slides from a PowerPoint, PDF, or screenshot template and the user expects its page roles, order, layout, text density, or figure placement to carry through.
+---
+
+# Drafting Template-Aligned Presentations
+
+Use the supplied template as the page plan and visual reference. Each drafted slide must map to a source template page before its copy is written. The template's original page number, screenshot number, and final slide number are separate identifiers.
+
+## Workflow
+
+1. **Set the deliverable.** Confirm whether the user wants an outline, slide copy, visual placeholders, or an actual deck. Record the requested slide range and whether it includes the cover and closing page. Follow any phased-writing instruction.
+
+2. **Inspect the template.**
+   - For PPT/PPTX, inspect the page sequence and recurring layouts. Preserve the source file.
+   - For PDF, use the `pdf` skill. Check the page count, split the source into one-page PDFs, and render the pages to images for visual review. Keep the original PDF unchanged. Record PDF page number, any printed slide number, and missing pages separately.
+   - For screenshots, inventory filenames and inspect visible page numbers and sequence. Filenames alone do not establish slide order. If the user asks to renumber them, use the confirmed page order and keep an old-name-to-new-name mapping.
+   - Use text extraction to find copy and labels; use rendered pages to confirm layout, hierarchy, figures, and visible text.
+
+3. **Build the page map before drafting.** Make one row per final slide with: final slide number, template screenshot/file ID, original template page number, page role, action (reuse/adapt/combine/omit), and source material. Preserve distinct page roles and order by default. If the requested slide count requires omissions or combinations, map the proposed changes and their effect before drafting. Keep sections separate when the template gives them separate pages; change that mapping only when the user explicitly approves a different structure.
+
+4. **Measure text density.** Estimate visible characters on each reference page, including titles, body copy, diagram labels, and table/chart text. Exclude screenshot UI, whitespace, punctuation, and page numbers when comparing character counts. For Chinese, compare character counts rather than word counts. Aim for roughly ±10% of the corresponding template page unless the user sets another target. If the source has dense figures or tables, compare both text volume and occupied area. Record the reference and draft counts in the manuscript notes, not on the slide.
+
+5. **Draft with a fixed slide record.** Use this structure for every slide:
+
+   ```text
+   Final slide number:
+   Template ID / original page:
+   Page role:
+   Slide title:
+   On-slide copy:
+   Figure need: [specific placeholder and composition] / [no figure needed]
+   Template text count / draft text count:
+   Source and unresolved placeholders:
+   ```
+
+   Write copy that can be pasted into the slide. A figure placeholder names what it shows, its arrangement, labels, and whether an existing asset can supply it. If the reference page is text-only, say so and retain its layout.
+
+6. **Check before handoff.** Verify the total slide count, continuous final numbering, every slide's template mapping, distinct page roles, text-density targets, source-backed facts, and all figure placeholders. Keep contractual targets separate from achieved results. Leave unknown names, dates, finances, and results as explicit placeholders. Follow project-specific exclusions from the user. Create a PPT/PPTX only when requested.
+
+## Quick Mapping Example
+
+| Final slide | Template file | Original page | Role | Draft action |
+|---|---|---:|---|---|
+| 5 | T04 | 4 | Project objective | Adapt text, retain paragraph layout |
+| 6 | T05 | 5 | Research content | Preserve as a separate page |
+| 7 | T06 | 6 | Technical indicators | Preserve as a separate page |
+
+The IDs are examples; use the actual filenames and page numbers from the supplied template.
+
+## Common Mistakes
+
+| Mistake | Correction |
+|---|---|
+| Using the template only for colors while inventing a new page order | Map each final slide to a template page and preserve page roles first |
+| Combining pages to save time when the template separates their roles | Reduce repeated or unrelated material first; change page roles only with the user's approval |
+| Replacing detailed template copy with one-line summaries | Compare visible character counts and page occupancy before finalizing |
+| Treating PDF page number, printed slide number, and screenshot filename as interchangeable | Track each identifier in its own mapping column |
+| Relying only on extracted PDF text | Render pages and inspect layout and labels visually |
+| Filling gaps with invented names or results | Keep explicit placeholders and cite the source used for each factual claim |
+
+
